@@ -4,6 +4,8 @@ Experimentální část semestrálního projektu do předmětu **AK9BI – Bezpe
 
 > *Využití velkého jazykového modelu pro třídění bezpečnostních alertů v SIEM Splunk: přesnost mapování na MITRE ATT&CK a odolnost vůči prompt injection*
 
+Text práce: [`prace/trenz_tomas_AK9BI_2026.docx`](prace/trenz_tomas_AK9BI_2026.docx).
+
 Repozitář obsahuje vše potřebné k zopakování experimentu: vybrané vzorky útoků, prompty, sadu testů prompt injection, vyhodnocovací skript, SPL detekce a surové výsledky.
 
 ## Co se měřilo
