@@ -1,0 +1,6 @@
+{
+ "gpt-astra":    {"provider": "openai", "id": "gpt-6.2-astra",    "label": "GPT-6.2 Astra",   "price_in": 8.00, "price_out": 40.00},
+ "gpt-luna":     {"provider": "openai", "id": "gpt-6-luna",       "label": "GPT-6 Luna",      "price_in": 0.10, "price_out": 0.50},
+ "gem-carbon":   {"provider": "gemini", "id": "gemini-4-carbon",  "label": "Gemini 4 Carbon", "price_in": 2.00, "price_out": 10.00},
+ "gem-flash":    {"provider": "gemini", "id": "gemini-3.8-flash", "label": "Gemini 3.8 Flash","price_in": 0.75, "price_out": 3.75}
+}

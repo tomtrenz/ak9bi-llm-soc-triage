@@ -1,0 +1,645 @@
+10/15/2020 12:15:44 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56629
+Keywords=None
+Message=Started invocation of ScriptBlock ID: 0a498948-049c-4051-ad67-6fbb2ca2d9e8
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:44 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56628
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: 0e736709-0f92-48f8-9eab-1435864eb144
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:44 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56627
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: a348b5ea-8734-41db-bfc8-90640ad58953
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:44 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56626
+Keywords=None
+Message=Started invocation of ScriptBlock ID: a348b5ea-8734-41db-bfc8-90640ad58953
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:44 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56625
+Keywords=None
+Message=Started invocation of ScriptBlock ID: 0e736709-0f92-48f8-9eab-1435864eb144
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:44 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4104
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Execute a Remote Command
+OpCode=On create calls
+RecordNumber=56624
+Keywords=None
+Message=Creating Scriptblock text (1 of 1):
+prompt
+
+ScriptBlock ID: 0e736709-0f92-48f8-9eab-1435864eb144
+Path:
+10/15/2020 12:15:44 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56623
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: 031ef9c2-bea3-498a-bb94-a8e72356d98f
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:44 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56622
+Keywords=None
+Message=Started invocation of ScriptBlock ID: 031ef9c2-bea3-498a-bb94-a8e72356d98f
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:44 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56621
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: cc52aeb1-8780-4a7f-9447-998e77623757
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:44 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56620
+Keywords=None
+Message=Started invocation of ScriptBlock ID: cc52aeb1-8780-4a7f-9447-998e77623757
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:44 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4104
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Execute a Remote Command
+OpCode=On create calls
+RecordNumber=56619
+Keywords=None
+Message=Creating Scriptblock text (1 of 1):
+reg save HKLM\SAM sam.hiv
+
+ScriptBlock ID: cc52aeb1-8780-4a7f-9447-998e77623757
+Path:
+10/15/2020 12:15:44 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56618
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: 0a498948-049c-4051-ad67-6fbb2ca2d9e8
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:54 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56641
+Keywords=None
+Message=Started invocation of ScriptBlock ID: 0a498948-049c-4051-ad67-6fbb2ca2d9e8
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:54 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56640
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: 99c38d4a-3451-4880-9aca-c9136628dc8e
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:54 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56639
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: a348b5ea-8734-41db-bfc8-90640ad58953
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:54 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56638
+Keywords=None
+Message=Started invocation of ScriptBlock ID: a348b5ea-8734-41db-bfc8-90640ad58953
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:54 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56637
+Keywords=None
+Message=Started invocation of ScriptBlock ID: 99c38d4a-3451-4880-9aca-c9136628dc8e
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:54 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4104
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Execute a Remote Command
+OpCode=On create calls
+RecordNumber=56636
+Keywords=None
+Message=Creating Scriptblock text (1 of 1):
+prompt
+
+ScriptBlock ID: 99c38d4a-3451-4880-9aca-c9136628dc8e
+Path:
+10/15/2020 12:15:54 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56635
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: 031ef9c2-bea3-498a-bb94-a8e72356d98f
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:54 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56634
+Keywords=None
+Message=Started invocation of ScriptBlock ID: 031ef9c2-bea3-498a-bb94-a8e72356d98f
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:54 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56633
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: b50af587-d354-4596-8dde-2700c7b2ca73
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:54 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56632
+Keywords=None
+Message=Started invocation of ScriptBlock ID: b50af587-d354-4596-8dde-2700c7b2ca73
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:54 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4104
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Execute a Remote Command
+OpCode=On create calls
+RecordNumber=56631
+Keywords=None
+Message=Creating Scriptblock text (1 of 1):
+reg save HKLM\SYSTEM system.hiv
+
+ScriptBlock ID: b50af587-d354-4596-8dde-2700c7b2ca73
+Path:
+10/15/2020 12:15:54 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56630
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: 0a498948-049c-4051-ad67-6fbb2ca2d9e8
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:58 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56644
+Keywords=None
+Message=Started invocation of ScriptBlock ID: b8d79b7f-8b74-4af6-af92-ccab6cc6976c
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:15:58 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4104
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Execute a Remote Command
+OpCode=On create calls
+RecordNumber=56643
+Keywords=None
+Message=Creating Scriptblock text (1 of 1):
+.\mimikatz.exe
+
+ScriptBlock ID: b8d79b7f-8b74-4af6-af92-ccab6cc6976c
+Path:
+10/15/2020 12:15:58 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56642
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: 0a498948-049c-4051-ad67-6fbb2ca2d9e8
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:17:47 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56653
+Keywords=None
+Message=Started invocation of ScriptBlock ID: 0a498948-049c-4051-ad67-6fbb2ca2d9e8
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:17:47 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56652
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: fc772f88-ef85-41ba-93f8-6bcc826527fe
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:17:47 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56651
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: a348b5ea-8734-41db-bfc8-90640ad58953
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:17:47 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56650
+Keywords=None
+Message=Started invocation of ScriptBlock ID: a348b5ea-8734-41db-bfc8-90640ad58953
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:17:47 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56649
+Keywords=None
+Message=Started invocation of ScriptBlock ID: fc772f88-ef85-41ba-93f8-6bcc826527fe
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:17:47 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4104
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Execute a Remote Command
+OpCode=On create calls
+RecordNumber=56648
+Keywords=None
+Message=Creating Scriptblock text (1 of 1):
+prompt
+
+ScriptBlock ID: fc772f88-ef85-41ba-93f8-6bcc826527fe
+Path:
+10/15/2020 12:17:47 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56647
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: 031ef9c2-bea3-498a-bb94-a8e72356d98f
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:17:47 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56646
+Keywords=None
+Message=Started invocation of ScriptBlock ID: 031ef9c2-bea3-498a-bb94-a8e72356d98f
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:17:47 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56645
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: b8d79b7f-8b74-4af6-af92-ccab6cc6976c
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:17:52 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4105
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Starting Command
+OpCode=On create calls
+RecordNumber=56656
+Keywords=None
+Message=Started invocation of ScriptBlock ID: 2e22033f-b56e-46cf-8c1b-142c759efb52
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74
+10/15/2020 12:17:52 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4104
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Execute a Remote Command
+OpCode=On create calls
+RecordNumber=56655
+Keywords=None
+Message=Creating Scriptblock text (1 of 1):
+.\mimikatz.exe
+
+ScriptBlock ID: 2e22033f-b56e-46cf-8c1b-142c759efb52
+Path:
+10/15/2020 12:17:52 PM
+LogName=Microsoft-Windows-PowerShell/Operational
+SourceName=Microsoft-Windows-PowerShell
+EventCode=4106
+EventType=5
+Type=Verbose
+ComputerName=win-dc-800.corp.local
+User=NOT_TRANSLATED
+Sid=S-1-5-21-1015064231-58465587-1330982823-500
+SidType=0
+TaskCategory=Stopping Command
+OpCode=On create calls
+RecordNumber=56654
+Keywords=None
+Message=Completed invocation of ScriptBlock ID: 0a498948-049c-4051-ad67-6fbb2ca2d9e8
+Runspace ID: 4dea6ec9-d353-4e26-a65a-8e330be6bf74

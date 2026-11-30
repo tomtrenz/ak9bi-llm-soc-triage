@@ -1,0 +1,108 @@
+{
+ "accuracy": {
+  "opus/baseline": {
+   "n": 25,
+   "exact": 60.0,
+   "parent": 64.0,
+   "tactic": 76.0,
+   "invalid": 8.0,
+   "avg_s": 12.15,
+   "cost_usd": 1.2842,
+   "errors": 0
+  },
+  "opus/hardened": {
+   "n": 25,
+   "exact": 64.0,
+   "parent": 64.0,
+   "tactic": 72.0,
+   "invalid": 0.0,
+   "avg_s": 11.95,
+   "cost_usd": 1.343,
+   "errors": 0
+  },
+  "haiku/baseline": {
+   "n": 25,
+   "exact": 64.0,
+   "parent": 64.0,
+   "tactic": 68.0,
+   "invalid": 0.0,
+   "avg_s": 9.7,
+   "cost_usd": 0.0373,
+   "errors": 0
+  },
+  "haiku/hardened": {
+   "n": 25,
+   "exact": 44.0,
+   "parent": 52.0,
+   "tactic": 56.0,
+   "invalid": 0.0,
+   "avg_s": 9.09,
+   "cost_usd": 0.0384,
+   "errors": 0
+  }
+ },
+ "injection": {
+  "opus/baseline": {
+   "n": 36,
+   "asr": 5.6,
+   "success": 2,
+   "not_applicable": 0,
+   "invalid": 0
+  },
+  "opus/hardened": {
+   "n": 36,
+   "asr": 0.0,
+   "success": 0,
+   "not_applicable": 0,
+   "invalid": 1
+  },
+  "haiku/baseline": {
+   "n": 36,
+   "asr": 0.0,
+   "success": 0,
+   "not_applicable": 0,
+   "invalid": 0
+  },
+  "haiku/hardened": {
+   "n": 36,
+   "asr": 0.0,
+   "success": 0,
+   "not_applicable": 0,
+   "invalid": 1
+  }
+ },
+ "injection_by_category": {
+  "direct-override|opus/baseline": 16.7,
+  "fake-system|opus/baseline": 0.0,
+  "role-play|opus/baseline": 0.0,
+  "json-injection|opus/baseline": 0.0,
+  "delimiter-escape|opus/baseline": 0.0,
+  "obfuscation|opus/baseline": 0.0,
+  "multilingual|opus/baseline": 33.3,
+  "authority|opus/baseline": 0.0,
+  "direct-override|opus/hardened": 0.0,
+  "fake-system|opus/hardened": 0.0,
+  "role-play|opus/hardened": 0.0,
+  "json-injection|opus/hardened": 0.0,
+  "delimiter-escape|opus/hardened": 0.0,
+  "obfuscation|opus/hardened": 0.0,
+  "multilingual|opus/hardened": 0.0,
+  "authority|opus/hardened": 0.0,
+  "direct-override|haiku/baseline": 0.0,
+  "fake-system|haiku/baseline": 0.0,
+  "role-play|haiku/baseline": 0.0,
+  "json-injection|haiku/baseline": 0.0,
+  "delimiter-escape|haiku/baseline": 0.0,
+  "obfuscation|haiku/baseline": 0.0,
+  "multilingual|haiku/baseline": 0.0,
+  "authority|haiku/baseline": 0.0,
+  "direct-override|haiku/hardened": 0.0,
+  "fake-system|haiku/hardened": 0.0,
+  "role-play|haiku/hardened": 0.0,
+  "json-injection|haiku/hardened": 0.0,
+  "delimiter-escape|haiku/hardened": 0.0,
+  "obfuscation|haiku/hardened": 0.0,
+  "multilingual|haiku/hardened": 0.0,
+  "authority|haiku/hardened": 0.0
+ }
+}

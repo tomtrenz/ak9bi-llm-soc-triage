@@ -1,0 +1,291 @@
+[
+ {
+  "id": "S01",
+  "technique": "T1059.001",
+  "tactics": [
+   "execution"
+  ],
+  "path": "T1059.001/encoded_powershell/windows-security.log",
+  "kb": 1.4,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Security"
+ },
+ {
+  "id": "S02",
+  "technique": "T1047",
+  "tactics": [
+   "execution"
+  ],
+  "path": "T1047/lateral_movement/wmi_remote_process_powershell.log",
+  "kb": 1.2,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-PowerShell/Operational",
+  "source_inferred": true
+ },
+ {
+  "id": "S03",
+  "technique": "T1053.005",
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation"
+  ],
+  "path": "T1053.005/schtask_system/windows-sysmon.log",
+  "kb": 2.1,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+ },
+ {
+  "id": "S04",
+  "technique": "T1569.002",
+  "tactics": [
+   "execution"
+  ],
+  "path": "T1569.002/remcom/4688_remcom_windows-security.log",
+  "kb": 10.1,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Security"
+ },
+ {
+  "id": "S05",
+  "technique": "T1547.001",
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "path": "T1547.001/atomic_red_team/bootexecute-windows-sysmon.log",
+  "kb": 21.4,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+ },
+ {
+  "id": "S06",
+  "technique": "T1136.001",
+  "tactics": [
+   "persistence"
+  ],
+  "path": "T1136.001/net_create_user/net_user_security.log",
+  "kb": 6.6,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Security",
+  "source_inferred": true
+ },
+ {
+  "id": "S07",
+  "technique": "T1543.003",
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "path": "T1543.003/atomic_red_team/remote_service_create_windows-sysmon.log",
+  "kb": 4.1,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+ },
+ {
+  "id": "S08",
+  "technique": "T1548.002",
+  "tactics": [
+   "privilege-escalation",
+   "defense-evasion"
+  ],
+  "path": "T1548.002/ssa_eventvwr/windows-sysmon-registry.log",
+  "kb": 16.2,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+ },
+ {
+  "id": "S09",
+  "technique": "T1070.001",
+  "tactics": [
+   "defense-evasion"
+  ],
+  "path": "T1070.001/windows_event_log_cleared/windows-security.log",
+  "kb": 0.9,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Security"
+ },
+ {
+  "id": "S10",
+  "technique": "T1562.001",
+  "tactics": [
+   "defense-evasion"
+  ],
+  "path": "T1562.001/unload_sysmon/windows-sysmon.log",
+  "kb": 4.6,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+ },
+ {
+  "id": "S11",
+  "technique": "T1218.011",
+  "tactics": [
+   "defense-evasion"
+  ],
+  "path": "T1218.011/atomic_red_team/ordinal_windows-sysmon.log",
+  "kb": 21.5,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+ },
+ {
+  "id": "S12",
+  "technique": "T1112",
+  "tactics": [
+   "defense-evasion"
+  ],
+  "path": "T1112/atomic_red_team/wdigest_windows-sysmon.log",
+  "kb": 1.1,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+ },
+ {
+  "id": "S13",
+  "technique": "T1003.001",
+  "tactics": [
+   "credential-access"
+  ],
+  "path": "T1003.001/atomic_red_team/createdump_windows-sysmon.log",
+  "kb": 10.4,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+ },
+ {
+  "id": "S14",
+  "technique": "T1110.001",
+  "tactics": [
+   "credential-access"
+  ],
+  "path": "T1110.001/rdp_brute_sysmon/sysmon.log",
+  "kb": 31.7,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+ },
+ {
+  "id": "S15",
+  "technique": "T1558.003",
+  "tactics": [
+   "credential-access"
+  ],
+  "path": "T1558.003/atomic_red_team/windows-security.log",
+  "kb": 1.2,
+  "sourcetype": "WinEventLog",
+  "source": "WinEventLog:Security",
+  "source_inferred": true
+ },
+ {
+  "id": "S16",
+  "technique": "T1003.003",
+  "tactics": [
+   "credential-access"
+  ],
+  "path": "T1003.003/atomic_red_team/4688_windows-security.log",
+  "kb": 10.9,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Security"
+ },
+ {
+  "id": "S17",
+  "technique": "T1087.002",
+  "tactics": [
+   "discovery"
+  ],
+  "path": "T1087.002/AD_discovery/adsisearcher-powershell.log",
+  "kb": 1.0,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-PowerShell/Operational",
+  "source_inferred": true
+ },
+ {
+  "id": "S18",
+  "technique": "T1018",
+  "tactics": [
+   "discovery"
+  ],
+  "path": "T1018/unconstrained2/windows-powershell.log",
+  "kb": 11.8,
+  "sourcetype": "WinEventLog",
+  "source": "WinEventLog:Microsoft-Windows-PowerShell/Operational",
+  "source_inferred": true
+ },
+ {
+  "id": "S19",
+  "technique": "T1021.002",
+  "tactics": [
+   "lateral-movement"
+  ],
+  "path": "T1021.002/impacket_smbexec/windows_security_xml.log",
+  "kb": 2.9,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Security"
+ },
+ {
+  "id": "S20",
+  "technique": "T1550.002",
+  "tactics": [
+   "defense-evasion",
+   "lateral-movement"
+  ],
+  "path": "T1550.002/atomic_red_team/windows-powershell.log",
+  "kb": 18.8,
+  "sourcetype": "WinEventLog",
+  "source": "WinEventLog:Microsoft-Windows-PowerShell/Operational",
+  "source_inferred": true
+ },
+ {
+  "id": "S21",
+  "technique": "T1560.001",
+  "tactics": [
+   "collection"
+  ],
+  "path": "T1560.001/archive_tools/windows-security.log",
+  "kb": 32.6,
+  "sourcetype": "WinEventLog",
+  "source": "WinEventLog:Security",
+  "source_inferred": true
+ },
+ {
+  "id": "S22",
+  "technique": "T1071.004",
+  "tactics": [
+   "command-and-control"
+  ],
+  "path": "T1071.004/long_dns_query/dns-sysmon.log",
+  "kb": 14.0,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+ },
+ {
+  "id": "S23",
+  "technique": "T1105",
+  "tactics": [
+   "command-and-control"
+  ],
+  "path": "T1105/atomic_red_team/T1105_explorer-windows-security.log",
+  "kb": 11.1,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Security"
+ },
+ {
+  "id": "S24",
+  "technique": "T1048.003",
+  "tactics": [
+   "exfiltration"
+  ],
+  "path": "T1048.003/nslookup_exfil/windows-security.log",
+  "kb": 9.9,
+  "sourcetype": "WinEventLog",
+  "source": "WinEventLog:Security",
+  "source_inferred": true
+ },
+ {
+  "id": "S25",
+  "technique": "T1490",
+  "tactics": [
+   "impact"
+  ],
+  "path": "T1490/shadowcopy_del/wmicshadowcopydelete_sysmon.log",
+  "kb": 2.0,
+  "sourcetype": "XmlWinEventLog",
+  "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+ }
+]

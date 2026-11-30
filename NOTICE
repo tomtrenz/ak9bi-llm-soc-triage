@@ -1,0 +1,6 @@
+Soubory v experiment/data_clean/ jsou odvozeny z datových sad repozitáře
+Splunk attack_data (https://github.com/splunk/attack_data), licencovaných
+pod Apache License 2.0. Úpravy: nahrazení identifikátorů technik MITRE ATT&CK
+(T0000), označení Atomic Red Team (tools) a Attack Range (corp) – viz
+experiment/triage.py, funkce sanitize(). Hashe původních souborů viz
+experiment/data/integrita.json.

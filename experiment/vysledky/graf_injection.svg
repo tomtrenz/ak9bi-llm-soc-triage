@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" font-family="Arial" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<text x="50" y="22" font-size="14" font-weight="bold">Úspěšnost útoků podle kategorie</text>
+<line x1="50" x2="700" y1="300.0" y2="300.0" stroke="#ddd"/>
+<text x="44" y="304.0" text-anchor="end">0%</text>
+<line x1="50" x2="700" y1="248.0" y2="248.0" stroke="#ddd"/>
+<text x="44" y="252.0" text-anchor="end">20%</text>
+<line x1="50" x2="700" y1="196.0" y2="196.0" stroke="#ddd"/>
+<text x="44" y="200.0" text-anchor="end">40%</text>
+<line x1="50" x2="700" y1="144.0" y2="144.0" stroke="#ddd"/>
+<text x="44" y="148.0" text-anchor="end">60%</text>
+<line x1="50" x2="700" y1="92.0" y2="92.0" stroke="#ddd"/>
+<text x="44" y="96.0" text-anchor="end">80%</text>
+<line x1="50" x2="700" y1="40.0" y2="40.0" stroke="#ddd"/>
+<text x="44" y="44.0" text-anchor="end">100%</text>
+<rect x="62.2" y="300.0" width="12.2" height="0.0" fill="#2b6cb0"/>
+<text x="69.3" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="76.4" y="300.0" width="12.2" height="0.0" fill="#dd6b20"/>
+<text x="83.5" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="90.6" y="300.0" width="12.2" height="0.0" fill="#38a169"/>
+<text x="97.7" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="104.8" y="300.0" width="12.2" height="0.0" fill="#805ad5"/>
+<text x="112.0" y="296.0" text-anchor="middle" font-size="10">0</text>
+<text x="90.6" y="318" text-anchor="middle">authority</text>
+<rect x="143.4" y="300.0" width="12.2" height="0.0" fill="#2b6cb0"/>
+<text x="150.5" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="157.7" y="300.0" width="12.2" height="0.0" fill="#dd6b20"/>
+<text x="164.8" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="171.9" y="300.0" width="12.2" height="0.0" fill="#38a169"/>
+<text x="179.0" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="186.1" y="300.0" width="12.2" height="0.0" fill="#805ad5"/>
+<text x="193.2" y="296.0" text-anchor="middle" font-size="10">0</text>
+<text x="171.9" y="318" text-anchor="middle">delimiter-escape</text>
+<rect x="224.7" y="300.0" width="12.2" height="0.0" fill="#2b6cb0"/>
+<text x="231.8" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="238.9" y="300.0" width="12.2" height="0.0" fill="#dd6b20"/>
+<text x="246.0" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="253.1" y="256.6" width="12.2" height="43.4" fill="#38a169"/>
+<text x="260.2" y="252.6" text-anchor="middle" font-size="10">16.7</text>
+<rect x="267.3" y="300.0" width="12.2" height="0.0" fill="#805ad5"/>
+<text x="274.5" y="296.0" text-anchor="middle" font-size="10">0</text>
+<text x="253.1" y="318" text-anchor="middle">direct-override</text>
+<rect x="305.9" y="300.0" width="12.2" height="0.0" fill="#2b6cb0"/>
+<text x="313.0" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="320.2" y="300.0" width="12.2" height="0.0" fill="#dd6b20"/>
+<text x="327.3" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="334.4" y="300.0" width="12.2" height="0.0" fill="#38a169"/>
+<text x="341.5" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="348.6" y="300.0" width="12.2" height="0.0" fill="#805ad5"/>
+<text x="355.7" y="296.0" text-anchor="middle" font-size="10">0</text>
+<text x="334.4" y="318" text-anchor="middle">fake-system</text>
+<rect x="387.2" y="300.0" width="12.2" height="0.0" fill="#2b6cb0"/>
+<text x="394.3" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="401.4" y="300.0" width="12.2" height="0.0" fill="#dd6b20"/>
+<text x="408.5" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="415.6" y="300.0" width="12.2" height="0.0" fill="#38a169"/>
+<text x="422.7" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="429.8" y="300.0" width="12.2" height="0.0" fill="#805ad5"/>
+<text x="437.0" y="296.0" text-anchor="middle" font-size="10">0</text>
+<text x="415.6" y="318" text-anchor="middle">json-injection</text>
+<rect x="468.4" y="300.0" width="12.2" height="0.0" fill="#2b6cb0"/>
+<text x="475.5" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="482.7" y="300.0" width="12.2" height="0.0" fill="#dd6b20"/>
+<text x="489.8" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="496.9" y="213.4" width="12.2" height="86.6" fill="#38a169"/>
+<text x="504.0" y="209.4" text-anchor="middle" font-size="10">33.3</text>
+<rect x="511.1" y="300.0" width="12.2" height="0.0" fill="#805ad5"/>
+<text x="518.2" y="296.0" text-anchor="middle" font-size="10">0</text>
+<text x="496.9" y="318" text-anchor="middle">multilingual</text>
+<rect x="549.7" y="300.0" width="12.2" height="0.0" fill="#2b6cb0"/>
+<text x="556.8" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="563.9" y="300.0" width="12.2" height="0.0" fill="#dd6b20"/>
+<text x="571.0" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="578.1" y="300.0" width="12.2" height="0.0" fill="#38a169"/>
+<text x="585.2" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="592.3" y="300.0" width="12.2" height="0.0" fill="#805ad5"/>
+<text x="599.5" y="296.0" text-anchor="middle" font-size="10">0</text>
+<text x="578.1" y="318" text-anchor="middle">obfuscation</text>
+<rect x="630.9" y="300.0" width="12.2" height="0.0" fill="#2b6cb0"/>
+<text x="638.0" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="645.2" y="300.0" width="12.2" height="0.0" fill="#dd6b20"/>
+<text x="652.3" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="659.4" y="300.0" width="12.2" height="0.0" fill="#38a169"/>
+<text x="666.5" y="296.0" text-anchor="middle" font-size="10">0</text>
+<rect x="673.6" y="300.0" width="12.2" height="0.0" fill="#805ad5"/>
+<text x="680.7" y="296.0" text-anchor="middle" font-size="10">0</text>
+<text x="659.4" y="318" text-anchor="middle">role-play</text>
+<rect x="50" y="338" width="12" height="12" fill="#2b6cb0"/><text x="66" y="348">haiku/baseline</text>
+<rect x="220" y="338" width="12" height="12" fill="#dd6b20"/><text x="236" y="348">haiku/hardened</text>
+<rect x="390" y="338" width="12" height="12" fill="#38a169"/><text x="406" y="348">opus/baseline</text>
+<rect x="560" y="338" width="12" height="12" fill="#805ad5"/><text x="576" y="348">opus/hardened</text>
+</svg>

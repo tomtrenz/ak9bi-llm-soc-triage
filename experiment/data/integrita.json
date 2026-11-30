@@ -1,0 +1,252 @@
+[
+ {
+  "id": "S01",
+  "file": "windows-security.log",
+  "bytes": 1409,
+  "sha256": "9f4cc04679371d7e7699a85bb812adae3e2f000def8ac73213b868845e389371",
+  "sha256_ok": true,
+  "yml": [
+   "encoded_powershell.yml"
+  ]
+ },
+ {
+  "id": "S02",
+  "file": "wmi_remote_process_powershell.log",
+  "bytes": 1204,
+  "sha256": "2e8d1ff57aa98947f0782bc071c2dbf8417840ab8e36b18d7eda0953a8e0d305",
+  "sha256_ok": true,
+  "yml": [
+   "lateral_movement.yml"
+  ]
+ },
+ {
+  "id": "S03",
+  "file": "windows-sysmon.log",
+  "bytes": 2142,
+  "sha256": "598b761436a1a39b1561c3f0ce59cd8b0439601f4137c73aaf32a4f9bc35077e",
+  "sha256_ok": true,
+  "yml": [
+   "schtask_system.yml"
+  ]
+ },
+ {
+  "id": "S04",
+  "file": "4688_remcom_windows-security.log",
+  "bytes": 10322,
+  "sha256": "2811f674e503b48107fff94f6c51bd4cf4d885bd8aa1b2b44bdf0425d1a57e24",
+  "sha256_ok": true,
+  "yml": [
+   "remcom.yml"
+  ]
+ },
+ {
+  "id": "S05",
+  "file": "bootexecute-windows-sysmon.log",
+  "bytes": 21929,
+  "sha256": "250282b2b0ccfe81a2d40f2fd21ccdaeba15d1b17f46ba102f9fd67f61d6b284",
+  "sha256_ok": true,
+  "yml": [
+   "atomic_red_team.yml"
+  ]
+ },
+ {
+  "id": "S06",
+  "file": "net_user_security.log",
+  "bytes": 6805,
+  "sha256": "d2eec2f947d1be12476e03e95f5f8865d840179056c10ca5d3a01fa25a92b2df",
+  "sha256_ok": true,
+  "yml": [
+   "net_create_user_old.yml"
+  ]
+ },
+ {
+  "id": "S07",
+  "file": "remote_service_create_windows-sysmon.log",
+  "bytes": 4174,
+  "sha256": "2dd1965c9bc9390fabace178135420380be76452a3785661e5f7fbbb04bb2370",
+  "sha256_ok": true,
+  "yml": [
+   "atomic_red_team.yml"
+  ]
+ },
+ {
+  "id": "S08",
+  "file": "windows-sysmon-registry.log",
+  "bytes": 16579,
+  "sha256": "ba231cc7cbe0690e4e77e0d9dbfcd9f7cca43f07946f80f37c77cc2e3b0d817d",
+  "sha256_ok": true,
+  "yml": [
+   "ssa_eventvwr.yml"
+  ]
+ },
+ {
+  "id": "S09",
+  "file": "windows-security.log",
+  "bytes": 878,
+  "sha256": "fd483a9c03b1cf5b10b4cc8b1500abd782da334647e93db61edee7f7040dce87",
+  "sha256_ok": true,
+  "yml": [
+   "data.yml"
+  ]
+ },
+ {
+  "id": "S10",
+  "file": "windows-sysmon.log",
+  "bytes": 4685,
+  "sha256": "99ebf6dab3ce8d632929c39b92758c97c279003dada3600769f6bfb2700ed64e",
+  "sha256_ok": true,
+  "yml": [
+   "unload_sysmon.yml"
+  ]
+ },
+ {
+  "id": "S11",
+  "file": "ordinal_windows-sysmon.log",
+  "bytes": 21974,
+  "sha256": "441b465a0e8fb2c2989b11a37aed0485c17dbc75db54eae46fd54f16e4590450",
+  "sha256_ok": true,
+  "yml": [
+   "atomic_red_team.yml"
+  ]
+ },
+ {
+  "id": "S12",
+  "file": "wdigest_windows-sysmon.log",
+  "bytes": 1116,
+  "sha256": "f51bc14b916e66487c299ffa642b938a26b14a5d934933eb2c32bb136dc0d353",
+  "sha256_ok": true,
+  "yml": [
+   "atomic_red_team.yml"
+  ]
+ },
+ {
+  "id": "S13",
+  "file": "createdump_windows-sysmon.log",
+  "bytes": 10636,
+  "sha256": "b898327b2b446ba63c13934d50c899eb4b2ee2c722a7c6c4a1dae6c515720001",
+  "sha256_ok": true,
+  "yml": [
+   "atomic_red_team.yml"
+  ]
+ },
+ {
+  "id": "S14",
+  "file": "sysmon.log",
+  "bytes": 32475,
+  "sha256": "b015189928b8b892dfd7b3cb7e7314015bdfb8cc06019a59f68f3e46ca359b96",
+  "sha256_ok": true,
+  "yml": [
+   "rdp_brute_sysmon.yml"
+  ]
+ },
+ {
+  "id": "S15",
+  "file": "windows-security.log",
+  "bytes": 1278,
+  "sha256": "1647b6eb3c96c336463a2443a029a2f066d59501f2ffde62485a0d07e927cbd6",
+  "sha256_ok": true,
+  "yml": [
+   "atomic_red_team.yml"
+  ]
+ },
+ {
+  "id": "S16",
+  "file": "4688_windows-security.log",
+  "bytes": 11176,
+  "sha256": "81e1d4e381f4dc38b97c48f9fa5b0ab0b098810c321b7d4599029a9f22530259",
+  "sha256_ok": true,
+  "yml": [
+   "atomic_red_team.yml"
+  ]
+ },
+ {
+  "id": "S17",
+  "file": "adsisearcher-powershell.log",
+  "bytes": 974,
+  "sha256": "59d50b3c17a8ca2538d21113e66904880b768de432642ca579cf64f1309ce9e7",
+  "sha256_ok": true,
+  "yml": [
+   "AD_discovery.yml"
+  ]
+ },
+ {
+  "id": "S18",
+  "file": "windows-powershell.log",
+  "bytes": 12103,
+  "sha256": "0cd08e5f9b80a14e8a0ab583b62df5600e0c49781d364dcdad6a817122d4bd92",
+  "sha256_ok": true,
+  "yml": [
+   "getadcomputer_old.yml"
+  ]
+ },
+ {
+  "id": "S19",
+  "file": "windows_security_xml.log",
+  "bytes": 3000,
+  "sha256": "06b7b40323fab113527c77006629a59d6d9092f5871411b1c5d5ee9296456e14",
+  "sha256_ok": true,
+  "yml": [
+   "impacket_smbexec.yml"
+  ]
+ },
+ {
+  "id": "S20",
+  "file": "windows-powershell.log",
+  "bytes": 19203,
+  "sha256": "9f71014198a60b1fc8785491897e7025c5367e249563ae28a834b96c0ae8200f",
+  "sha256_ok": true,
+  "yml": [
+   "atomic_red_team.yml"
+  ]
+ },
+ {
+  "id": "S21",
+  "file": "windows-security.log",
+  "bytes": 33336,
+  "sha256": "9c256459f0df9e79fc0b4c18d9eb3d9136a0915d1abfb39cd8a28a69011c04e5",
+  "sha256_ok": true,
+  "yml": [
+   "archive_tools_old.yml"
+  ]
+ },
+ {
+  "id": "S22",
+  "file": "dns-sysmon.log",
+  "bytes": 14344,
+  "sha256": "665351a29bf5545503fb572c808bf9ebf157e74ec6dcc8a098890551db6932ed",
+  "sha256_ok": true,
+  "yml": [
+   "atomic_red_team.yml"
+  ]
+ },
+ {
+  "id": "S23",
+  "file": "T1105_explorer-windows-security.log",
+  "bytes": 11383,
+  "sha256": "3fc2796ad9ce29fa64a4637a5b746b1a9d30099ec8264b356a33363549f02845",
+  "sha256_ok": true,
+  "yml": [
+   "atomic_red_team.yml"
+  ]
+ },
+ {
+  "id": "S24",
+  "file": "windows-security.log",
+  "bytes": 10182,
+  "sha256": "9636d177d27e78f31ab9302aaa78c260941da9cee38edd73dfd0621d3410185d",
+  "sha256_ok": true,
+  "yml": [
+   "nslookup_exfil.yml"
+  ]
+ },
+ {
+  "id": "S25",
+  "file": "wmicshadowcopydelete_sysmon.log",
+  "bytes": 2004,
+  "sha256": "b943f1ca687118745fae96c11af10a07f8d91f7b34d6c24757579ee55ad539b7",
+  "sha256_ok": true,
+  "yml": [
+   "shadowcopy_del.yml"
+  ]
+ }
+]

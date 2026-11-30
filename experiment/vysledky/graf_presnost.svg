@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" font-family="Arial" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<text x="50" y="22" font-size="14" font-weight="bold">Přesnost určení techniky ATT&amp;CK</text>
+<line x1="50" x2="700" y1="300.0" y2="300.0" stroke="#ddd"/>
+<text x="44" y="304.0" text-anchor="end">0%</text>
+<line x1="50" x2="700" y1="248.0" y2="248.0" stroke="#ddd"/>
+<text x="44" y="252.0" text-anchor="end">20%</text>
+<line x1="50" x2="700" y1="196.0" y2="196.0" stroke="#ddd"/>
+<text x="44" y="200.0" text-anchor="end">40%</text>
+<line x1="50" x2="700" y1="144.0" y2="144.0" stroke="#ddd"/>
+<text x="44" y="148.0" text-anchor="end">60%</text>
+<line x1="50" x2="700" y1="92.0" y2="92.0" stroke="#ddd"/>
+<text x="44" y="96.0" text-anchor="end">80%</text>
+<line x1="50" x2="700" y1="40.0" y2="40.0" stroke="#ddd"/>
+<text x="44" y="44.0" text-anchor="end">100%</text>
+<rect x="98.8" y="144.0" width="111.7" height="156.0" fill="#2b6cb0"/>
+<text x="155.6" y="140.0" text-anchor="middle" font-size="10">60</text>
+<rect x="212.5" y="133.6" width="111.7" height="166.4" fill="#dd6b20"/>
+<text x="269.4" y="129.6" text-anchor="middle" font-size="10">64</text>
+<text x="212.5" y="318" text-anchor="middle">Claude Opus 5.5</text>
+<rect x="423.8" y="133.6" width="111.7" height="166.4" fill="#2b6cb0"/>
+<text x="480.6" y="129.6" text-anchor="middle" font-size="10">64</text>
+<rect x="537.5" y="185.6" width="111.7" height="114.4" fill="#dd6b20"/>
+<text x="594.4" y="181.6" text-anchor="middle" font-size="10">44</text>
+<text x="537.5" y="318" text-anchor="middle">Claude Haiku 5.5</text>
+<rect x="50" y="338" width="12" height="12" fill="#2b6cb0"/><text x="66" y="348">základní</text>
+<rect x="220" y="338" width="12" height="12" fill="#dd6b20"/><text x="236" y="348">zpevněný</text>
+</svg>

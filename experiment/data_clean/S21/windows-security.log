@@ -1,0 +1,656 @@
+11/23/2021 08:35:31 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559.corp.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=289221
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		corp
+	Logon ID:		0x1D4CF5
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x14fc
+	New Process Name:	C:\Program Files\7-Zip\7z.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0xe74
+	Creator Process Name:	C:\Windows\System32\cmd.exe
+	Process Command Line:	7z.exe
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 08:35:00 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559.corp.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=289213
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		corp
+	Logon ID:		0x1D4CF5
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x1280
+	New Process Name:	C:\Program Files\7-Zip\7z.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0x17e8
+	Creator Process Name:	C:\ProgramData\chocolatey\bin\7z.exe
+	Process Command Line:	"c:\program files\7-zip\7z.exe"
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 08:35:00 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559.corp.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=289212
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		corp
+	Logon ID:		0x1D4CF5
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x17e8
+	New Process Name:	C:\ProgramData\chocolatey\bin\7z.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0xe74
+	Creator Process Name:	C:\Windows\System32\cmd.exe
+	Process Command Line:	7z.exe
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 08:34:50 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559.corp.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=289208
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		corp
+	Logon ID:		0x1D4CF5
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x196c
+	New Process Name:	C:\Program Files\7-Zip\7z.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0x19d0
+	Creator Process Name:	C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+	Process Command Line:	"C:\Program Files\7-Zip\7z.exe"
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 08:32:56 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559.corp.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=289180
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		corp
+	Logon ID:		0x1D4CF5
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x19b8
+	New Process Name:	C:\Windows\System32\conhost.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0x478
+	Creator Process Name:	C:\Program Files\7-Zip\7z.exe
+	Process Command Line:	\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 08:32:56 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559.corp.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=289179
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		corp
+	Logon ID:		0x1D4CF5
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x478
+	New Process Name:	C:\Program Files\7-Zip\7z.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0x80c
+	Creator Process Name:	C:\Windows\explorer.exe
+	Process Command Line:	"C:\Program Files\7-Zip\7z.exe" 
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 08:27:59 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559.corp.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=289103
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		corp
+	Logon ID:		0x1D4CF5
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x548
+	New Process Name:	C:\Program Files\7-Zip\7z.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0x1968
+	Creator Process Name:	C:\ProgramData\chocolatey\bin\7z.exe
+	Process Command Line:	"c:\program files\7-zip\7z.exe"
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 08:27:59 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559.corp.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=289102
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		corp
+	Logon ID:		0x1D4CF5
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x1968
+	New Process Name:	C:\ProgramData\chocolatey\bin\7z.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0x19d0
+	Creator Process Name:	C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+	Process Command Line:	"C:\ProgramData\chocolatey\bin\7z.exe"
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 08:20:33 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559.corp.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=288967
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		corp
+	Logon ID:		0x1D4CF5
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x16a8
+	New Process Name:	C:\Program Files\7-Zip\7z.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0x758
+	Creator Process Name:	C:\ProgramData\chocolatey\bin\7z.exe
+	Process Command Line:	"c:\program files\7-zip\7z.exe"
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 08:20:32 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559.corp.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=288966
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		corp
+	Logon ID:		0x1D4CF5
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x758
+	New Process Name:	C:\ProgramData\chocolatey\bin\7z.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0x19d0
+	Creator Process Name:	C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+	Process Command Line:	"C:\ProgramData\chocolatey\bin\7z.exe"
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 08:03:17 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559.corp.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=288636
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		corp
+	Logon ID:		0x1D4CF5
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x1968
+	New Process Name:	C:\Program Files\7-Zip\7z.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0x14c0
+	Creator Process Name:	C:\ProgramData\chocolatey\bin\7z.exe
+	Process Command Line:	"c:\program files\7-zip\7z.exe"
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 08:03:17 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559.corp.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=288635
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		corp
+	Logon ID:		0x1D4CF5
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x14c0
+	New Process Name:	C:\ProgramData\chocolatey\bin\7z.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0x19d0
+	Creator Process Name:	C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+	Process Command Line:	"C:\ProgramData\chocolatey\bin\7z.exe"
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 07:37:36 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=282115
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		WIN-DC-559
+	Logon ID:		0x88B29
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x9dc
+	New Process Name:	C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0xe14
+	Creator Process Name:	C:\ProgramData\chocolatey\tools\shimgen.exe
+	Process Command Line:	"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /noconfig /checked+ /nowarn:1701,1702 /nostdlib+ /platform:AnyCPU /errorreport:prompt /main:shim.ShimProgram /errorendlocation /preferreduilang:en-US /highentropyva- /reference:"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll" /reference:"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll" /reference:"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll" /debug- /filealign:512 /optimize+ /out:"C:\ProgramData\chocolatey\bin\7z.exe" /target:exe /utf8output /win32icon:"C:\ProgramData\shimgen\generatedfiles\20211123_073736_1522\shim.ico" /win32manifest:"C:\ProgramData\shimgen\generatedfiles\20211123_073736_1522\app.manifest" "C:\ProgramData\shimgen\generatedfiles\20211123_073736_1522\CommandExecutor.cs" "C:\ProgramData\shimgen\generatedfiles\20211123_073736_1522\ShimProgram.cs" "C:\ProgramData\shimgen\generatedfiles\20211123_073736_1522\Assembly.cs"
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 07:37:36 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=282114
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		WIN-DC-559
+	Logon ID:		0x88B29
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0xe14
+	New Process Name:	C:\ProgramData\chocolatey\tools\shimgen.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0xb1c
+	Creator Process Name:	C:\ProgramData\chocolatey\choco.exe
+	Process Command Line:	"C:\ProgramData\chocolatey\tools\shimgen.exe" -o "C:\ProgramData\chocolatey\bin\7z.exe" -p "c:\program files\7-zip\7z.exe" -i "C:\Program Files\7-Zip\7z.exe"
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 07:37:36 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=282115
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		WIN-DC-559
+	Logon ID:		0x88B29
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x9dc
+	New Process Name:	C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0xe14
+	Creator Process Name:	C:\ProgramData\chocolatey\tools\shimgen.exe
+	Process Command Line:	"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /noconfig /checked+ /nowarn:1701,1702 /nostdlib+ /platform:AnyCPU /errorreport:prompt /main:shim.ShimProgram /errorendlocation /preferreduilang:en-US /highentropyva- /reference:"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll" /reference:"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll" /reference:"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll" /debug- /filealign:512 /optimize+ /out:"C:\ProgramData\chocolatey\bin\7z.exe" /target:exe /utf8output /win32icon:"C:\ProgramData\shimgen\generatedfiles\20211123_073736_1522\shim.ico" /win32manifest:"C:\ProgramData\shimgen\generatedfiles\20211123_073736_1522\app.manifest" "C:\ProgramData\shimgen\generatedfiles\20211123_073736_1522\CommandExecutor.cs" "C:\ProgramData\shimgen\generatedfiles\20211123_073736_1522\ShimProgram.cs" "C:\ProgramData\shimgen\generatedfiles\20211123_073736_1522\Assembly.cs"
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+11/23/2021 07:37:36 AM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=win-dc-559
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=282114
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		corp\Administrator
+	Account Name:		Administrator
+	Account Domain:		WIN-DC-559
+	Logon ID:		0x88B29
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0xe14
+	New Process Name:	C:\ProgramData\chocolatey\tools\shimgen.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\High Mandatory Level
+	Creator Process ID:	0xb1c
+	Creator Process Name:	C:\ProgramData\chocolatey\choco.exe
+	Process Command Line:	"C:\ProgramData\chocolatey\tools\shimgen.exe" -o "C:\ProgramData\chocolatey\bin\7z.exe" -p "c:\program files\7-zip\7z.exe" -i "C:\Program Files\7-Zip\7z.exe"
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
